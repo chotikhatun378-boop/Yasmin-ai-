@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">YESMIN AI</string>
+    <string name="app_subtitle">PERSONAL NEURAL ASSISTANT</string>
+    <string name="accessibility_service_label">YESMIN AI Phone Control</string>
+    <string name="accessibility_service_description">Allows YESMIN AI to inspect visible non-sensitive interface elements, scroll lists, navigate back, click requested buttons, and enter confirmed text strictly when you ask. Never bypasses locks, passwords, OTPs, payments, or permission dialogs.</string>
+    <string name="voice_channel_name">YESMIN AI Voice Session</string>
+    <string name="voice_channel_desc">Shows when the microphone session is actively listening on your request.</string>
+    <string name="screen_channel_name">YESMIN AI Screen Vision</string>
+    <string name="screen_channel_desc">Shows when screen sharing is active for Gemini visual analysis.</string>
+    <string name="reminder_channel_name">YESMIN AI Reminders</string>
+    <string name="reminder_channel_desc">Notifications for reminders you create with YESMIN AI.</string>
+    <string name="action_stop">Stop</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "YESMIN AI",
+  "description": "Personal futuristic JARVIS-inspired Android voice and screen vision AI assistant powered by Gemini via Firebase AI Logic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
